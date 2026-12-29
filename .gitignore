@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.o
+*.obj
+*.out
+*.exe
+test_mystl
+test_main
+demo
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
