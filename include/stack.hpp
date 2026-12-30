@@ -6,34 +6,22 @@
 template <class T>
 class stack
 {
-        struct Snode<T> *first;
-        int iCount;
+    struct Snode<T> *first;
+    int iCount;
 
     public:
         stack();
-
         stack(const stack &obj);
-
         stack& operator=(const stack &obj);
-
         ~stack();
-
         void push(T iNo);
-
         T pop();
-
         T peek();
-
         void display();
-
         int count() const;
-
         bool search(T key);
-
         void generate_stack(const T Arr[], int iSize);
-
         void clear();
-
         T* to_array() const;
 };
 
